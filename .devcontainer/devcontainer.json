@@ -1,0 +1,12 @@
+{
+  "name": "Gestor de tareas",
+  "image": "mcr.microsoft.com/devcontainers/rust:1-1-bookworm",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": {
+      "label": "Gestor de tareas",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": "cargo fetch"
+}
